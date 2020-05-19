@@ -1,11 +1,10 @@
 ## Inherent Attribute
 `gender`  
-`birthday`  
-`birthplace`
+`birth {year, month, day, country, place}`
 
 ## Assigned Attribute
 `name`  
-`country`  
+`nationality`  
 `home_address`  
 `social_number`  
 `phone_number`
@@ -15,3 +14,6 @@
 `reputation`  
 `services`  
 
+## Proof
+`issuer`
+`issuer_signature`
