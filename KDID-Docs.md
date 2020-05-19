@@ -1,5 +1,5 @@
 ## Inherent Attribute
-`birthday`, `birth_place`
+`gender`, `birthday`, `birth_place`
 
 ## Assigned Attribute
 `name`
