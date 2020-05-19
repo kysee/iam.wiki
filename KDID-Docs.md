@@ -1,18 +1,11 @@
+## Inherent Attribute
+`birthday`, `birth_place`
+
+## Assigned Attribute
 `name`
-
-`birthday`
-
 `country`, `home`, `address`
+`social_number`, `phone_number`
 
-`social number`, `phone number`
-
-
+## Accumulated Attribute
 `location`
-
-
-### Inherent Attribute
-
-### Assigned Attribute
-
-### Accumulated Attribute
 
