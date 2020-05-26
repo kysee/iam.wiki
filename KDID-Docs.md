@@ -1,6 +1,6 @@
 ## Inherent Attribute
-`gender`  
-`birth {year, month, day, country, place}`
+`gender` : string, mandatory -   
+`birth` : object, mandatory -  `year`,`month`,`day`,`time`,`country`,`place`  
 
 ## Assigned Attribute
 `name`  
@@ -17,3 +17,17 @@
 ## Proof
 `issuer`
 `issuer_signature`
+
+## Sample
+```json
+{
+   "gender":"F",
+   "birth": {
+       "year": 1974,
+       "month": 12,
+       "day": 5,
+       "county": "KR",
+       "place": "some place"
+    },
+    
+```
