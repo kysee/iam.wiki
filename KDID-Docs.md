@@ -36,14 +36,14 @@
     "social_number": "123434332-3423",
     "phone_number": "+821099992222",
     
+    "issuer": "0987654321ABCDEFABCD0987654321ABCDEFABCD",
+    "issuer_signature": "ABCDEFABCD0987654321ABCDEFABCD0987654321ABCDEFABCD0987654321ABCD"
+    
     "location": "39.342342,128.31423423",
     "reputation": "some",
     "services":[
          "id@service.com",
          "id2@service.com"
-    ],
-
-    "issuer":"0987654321ABCDEFABCD0987654321ABCDEFABCD",
-    "issuer_signature": "ABCDEFABCD0987654321ABCDEFABCD0987654321ABCDEFABCD0987654321ABCD",
+    ]
 }
 ```
