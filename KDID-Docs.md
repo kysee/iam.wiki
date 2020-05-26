@@ -29,5 +29,20 @@
        "county": "KR",
        "place": "some place"
     },
+
+    "name":"MyName",
+    "nationality": "KR",
+    "home_address": "MyHome is...",
+    "social_number": "123434332-3423",
+    "phone_number": "+821099992222",
     
+    "location": "39.342342,128.31423423",
+    "reputation": "some",
+    "services":[
+         "id@service.com",
+         "id2@service.com"
+    ],
+
+    "issuer":"0987654321ABCDEFABCD0987654321ABCDEFABCD",
+    "issuer_signature": "ABCDEFABCD0987654321ABCDEFABCD0987654321ABCDEFABCD0987654321ABCD",
 ```
