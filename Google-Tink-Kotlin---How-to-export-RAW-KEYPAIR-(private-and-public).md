@@ -26,7 +26,7 @@
         println("encoded pub: " + toHex(pubKeyStream.toByteArray()))
       
         //
-        // Raw KeyPair : Method 2
+        // Raw KeyPair : Method 1
         //
         val keyset1 = CleartextKeysetHandle.getKeyset(keysetHandle)
         val prvKey1 = Ed25519PrivateKey.parseFrom(keyset1.getKey(0).getKeyData().getValue());
