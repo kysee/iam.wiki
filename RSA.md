@@ -11,7 +11,7 @@ d &\equiv e^{-1}\pmod{\varnothing(N)} \\
 \end{split}
 -->
 
-<img src="http://latex2png.com/pngs/0019e3b9082f710c6e755f82f25e45f2.png" width="300"/>
+<img src="http://latex2png.com/pngs/09b3dc1a5a54302774468b1dc6bddd2a.png"/>
   
 'e' is public key and 'd' is private key  
 To encrypt a number m, multiply m by itself e times.  
