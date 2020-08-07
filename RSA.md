@@ -26,16 +26,18 @@ D(C) = C<sup>d</sup> (mod N) = m
 
 ## Example
 
+```
 p = 5, q = 11  
-**N** = p * q = **55**  
-**O(N)** = (p-1) * (q-1) = 4 * 10 = **40**   
+N = p * q = 55  
+O(N) = (p-1) * (q-1) = 4 * 10 = 40   
   
-**e** = **7**  
+e = 7  // e should be less than 40, coprime with 40, and in Z(integer).
   
-**e * d** = 1 (mod O(N))  
-**7 * d** = 1 (mod 40)  
-**d** = **23**
+e * d = 1 (mod O(N))  
+7 * d = 1 (mod 40)  
+d = 23 // it is modulo inverse for 7 (mod 40)
   
 m = 12
 E(12) = 12<sup>7</sup> = 23 (mod 55)  
 D(23) = 23<sup>23</sup> = 12 (mod 55)
+```
