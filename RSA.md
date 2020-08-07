@@ -18,4 +18,6 @@ For big prime number `p` and `q`,
   
 - `e` is public key and `d` is private key.  
 - To encrypt a number `m`, multiply it by itself `e` times.  
-- To decrypt a number `c`, which is a encrypted number, multiply it by itself `d` times. 
+E(m) = m<sup>e</sup> (mod N) = C  
+- To decrypt a number `c`, which is a encrypted number, multiply it by itself `d` times.  
+D(C) = C<sup>d</sup> (mod N) = m
