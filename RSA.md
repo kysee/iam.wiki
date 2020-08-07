@@ -1,9 +1,18 @@
-<script type="text/javascript" async
-src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.2/MathJax.js? 
-config=TeX-MML-AM_CHTML"
-</script>
+<!--
+\begin{split}
+N &= p \cdot q \\
+\varnothing(N) &= (p-1) \cdot (q-1) \\
+\\
+e &= \text{random number} \\
+&(\because e \in \mathbb{Z}, e < \varnothing(N), e \text{ is coprime with } \varnothing(N)) \\
+\\
+d \cdot e &\equiv 1\pmod{\varnothing(N)} \\
+d &\equiv e^{-1}\pmod{\varnothing(N)} \\
+\end{split}
+-->
 
-$$x_{1,2} = -b\frac{\sqrt{b^2-4\cdot a \cdot c}{2a}$$
-
-소수 p, q \\
-$$N = p/dot p$$
+<img src="http://latex2png.com/pngs/0019e3b9082f710c6e755f82f25e45f2.png" width="300"/>
+  
+'e' is public key and 'd' is private key  
+To encrypt a number m, multiply m by itself e times.  
+To decrypt a number c, which was encrypted, multiply c by itself d times. 
