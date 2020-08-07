@@ -15,7 +15,6 @@ For big prime number `p` and `q`,
 <br>   
 <img src="http://latex2png.com/pngs/df871fd61271fc786e3c55ae3dfd42c5.png"/>  
 <br>   
-<br>   
   
 - `e` is public key and `d` is private key.  
 - To encrypt a number `m`, multiply it by itself `e` times.  
