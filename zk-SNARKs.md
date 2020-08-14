@@ -1,4 +1,4 @@
-- t h = (v<sub>0 + a1v1 + ... + amvm) (w0 + b1w1 + ... + bmwm)
+- t h = (v<sub>0</sub> + a<sub>1</sub>v<sub>1</sub> + ... + a<sub>m</sub>v<sub>m</sub>) (w<sub>0</sub> + b<sub>1</sub>w<sub>1</sub> + ... + b<sub>m</sub>w<sub>m</sub>)
 - f: {(i, j) | 1 ≤ i ≤ n, j ∈ {0, 1}} → {1, …, m} 
 
 ## Public Parameters
