@@ -18,3 +18,9 @@
 - V<sub>free</sub> := E(v<sub>free</sub>(s)),   W := E(w(s)),   H := E(h(s)),
 - V'<sub>free</sub> := E(α v<sub>free</sub>(s)),   W' := E(α w(s)),   H' := E(α h(s)),
 - Y := E(βv v<sub>free</sub>(s) + βw w(s)))
+
+
+## Why are polynomials used ?
+> the new protocol requires only one round and gives overwhelming confidence  
+> (almost 100% assuming d is sufficiently smaller than the upper bound of the range) in the statement compared to the inefficient bit check protocol.  
+[Source is here](https://medium.com/@imolfar/why-and-how-zk-snark-works-1-introduction-the-medium-of-a-proof-d946e931160)
