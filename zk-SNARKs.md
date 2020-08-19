@@ -20,8 +20,14 @@
 - Y := E(βv v<sub>free</sub>(s) + βw w(s)))
 
 
-## Q&A
+## Notes
 **Why are polynomials used ?**
 > the new protocol requires only one round and gives overwhelming confidence  
 > (almost 100% assuming d is sufficiently smaller than the upper bound of the range) in the statement compared to the inefficient bit check protocol.  
 [Source is here](https://medium.com/@imolfar/why-and-how-zk-snark-works-1-introduction-the-medium-of-a-proof-d946e931160)
+
+**Polynomial Identity 를 이용한 protocol**
+- Prover 가 p(x) = t(x)*h(x) 를 안다고 주장.
+- Verifier 는 random number `r` 을 Prover 에게 전달.
+- Prover 는 p(r), h(r) 을 계산한여 이를 Verifier 에게 전달.
+- Verifier 는 자신이 직접 계산한 t(r) 과 수신한 p(r), h(r)을 가지고 `p(r) = t(r)*h(r)` 을 확인.
