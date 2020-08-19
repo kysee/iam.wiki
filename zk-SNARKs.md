@@ -30,4 +30,5 @@
 - Prover 가 p(x) = t(x)*h(x) 를 안다고 주장.
 - Verifier 는 random number `r` 을 Prover 에게 전달.
 - Prover 는 p(r), h(r) 을 계산한여 이를 Verifier 에게 전달.
-- Verifier 는 자신이 직접 계산한 t(r) 과 수신한 p(r), h(r)을 가지고 `p(r) = t(r)*h(r)` 을 확인.
+- Verifier 는 자신이 직접 계산한 t(r) 과 수신한 p(r), h(r)을 가지고 `p(r) = t(r)*h(r)` 을 확인.  
+Verifier 는 Prover 가 적어도 t(x) 를 포함하는 다항식 p(x)를 알고 있음을 확인.
