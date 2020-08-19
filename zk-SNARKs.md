@@ -30,5 +30,17 @@
 Prover 는 `p(x)` 를 알고 있다고 주장할 때,  
 - Verifier 는 random number `r` 을 Prover 에게 전달.
 - Prover 는 `p(r)`, `h(r)` 을 계산, Verifier 에게 전달.
-- Verifier 는 자신이 직접 계산한 `t(r)` 과 수신한 p(r), h(r)을 가지고 `p(r) = t(r)*h(r)` 을 확인.  
-Prover 의 `p(x)`는 `t(x)` **cofactors**로 포함하는 다항식임이 증명.
+- Verifier 는 자신이 직접 계산한 `t(r)` 과 수신한 p(r), h(r)을 가지고 `p(r) = t(r)⋅h(r)` 을 확인.  
+Prover 의 `p(x)`는 `t(x)` **cofactors**로 포함하는 다항식임이 증명.  
+  
+**Polynomial Identity check protocol 의 문제점**
+- Prover may not know the claimed polynomial `p(x)` at all.
+He can calculate evaluation `t = t(r)`, select a random number h and set `p = t⋅h`,
+which will be accepted by the verifier as valid, since equation holds.  
+- Because prover knows the random point `x = r`,
+he can construct any polynomial which has one shared point at `r` with `t(r) ⋅ h(r)`.
+- In the original statement, prover claims to know a polynomial of a particular degree,
+in the current protocol there is no enforcement of degree.  
+Hence prover can cheat by using a polynomial of higher degree which also satisfies the cofactors check.
+
+위와 같은 문제를 해결하기 위해 Blind Evaluation 을 사용.
