@@ -71,7 +71,7 @@ E(p(s)) 는,
 **Problem**
 
 - Prover 에게 Verifier 의 정보(r) 공개하지 않고도 polynomial evaluation 가능하게 되었으나, 
-- 여전히 Prover 는 Verifier 가 제공한 값이 아닌 다른 방법으로 p' = h' &centerdot; t(s) 를 만족하는 값을 만들어 낼 수 있음.  
+- 여전히 Prover 는 Verifier 가 제공한 값이 아닌 다른 방법으로 p' = h' &centerdot; t(s) 를 만족하는 값을 만들어 낼 수 있음.
 [ref.](https://medium.com/@imolfar/why-and-how-zk-snark-works-2-proving-knowledge-of-a-polynomial-f817760e2805)
 
 ## Knowledge-of-Exponent Assumption
