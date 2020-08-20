@@ -88,6 +88,8 @@ E(p(s)) 는,
 
 **Problem**
 
+- Prover 에게 Verifier 의 정보(r) 공개하지 않고도 polynomial evaluation 가능하게 되었으나, 
+- 여전히 Prover 는 Verifier 가 제공한 값이 아닌 다른 방법으로 p' = h' &centerdot; t(s) 를 만족하는 값을 만들어 낼 수 있음.  
 
 ### Knowledge-of-Exponent Assumption
 - Verifier 가 준 E(s<sup>0</sup>), E(s<sup>1</sup>), ... , E(s<sup>d</sup>) 사용을 강제 하기 위하여.
