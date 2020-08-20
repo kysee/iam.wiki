@@ -1,23 +1,23 @@
 > It's from https://blog.ethereum.org/2016/12/05/zksnarks-in-a-nutshell/
 
-- t h = (v<sub>0</sub> + a<sub>1</sub>v<sub>1</sub> + ... + a<sub>m</sub>v<sub>m</sub>) (w<sub>0</sub> + b<sub>1</sub>w<sub>1</sub> + ... + b<sub>m</sub>w<sub>m</sub>)
+- t &centerdot; h = (v<sub>0</sub> + a<sub>1</sub>v<sub>1</sub> + ... + a<sub>m</sub>v<sub>m</sub>) (w<sub>0</sub> + b<sub>1</sub>w<sub>1</sub> + ... + b<sub>m</sub>w<sub>m</sub>)
 - f: {(i, j) | 1 ≤ i ≤ n, j ∈ {0, 1}} → {1, …, m} restricts the values of a<sub>1</sub>,…,a<sub>m</sub>, b<sub>1</sub>,…,b<sub>m</sub>.
 
 ## Public Parameters
 - E(s<sup>0</sup>), ..., E(s<sup>d</sup>), E(α s<sup>0</sup>), ..., E(α s<sup>d</sup>)
 - E(t(s)), E(α t(s))
-- E(v<sub>0</sub>(s)), ..., E(v<sub>m</sub>(s)), E(α v<sub>0</sub>(s)), ..., E(α v<sub>m</sub>(s))
-- E(w<sub>0</sub>(s)), ..., E(w<sub>m</sub>(s)), E(α w<sub>0</sub>(s)), ..., E(α w<sub>m</sub>(s))
+- E(v<sub>0</sub>(s)), ..., E(v<sub>m</sub>(s)), E(α &centerdot; v<sub>0</sub>(s)), ..., E(α &centerdot; v<sub>m</sub>(s))
+- E(w<sub>0</sub>(s)), ..., E(w<sub>m</sub>(s)), E(α &centerdot; w<sub>0</sub>(s)), ..., E(α &centerdot; w<sub>m</sub>(s))
 
-- E(γ), E(βv γ), E(βw γ),
-- E(βv v<sub>1</sub>(s)), ..., E(βv v<sub>m</sub>(s))
-- E(βw w<sub>1</sub>(s)), ..., E(βw w<sub>m</sub>(s))
-- E(βv t(s)), E(βw t(s))
+- E(γ), E(βv &centerdot; γ), E(βw &centerdot; γ),
+- E(βv &centerdot; v<sub>1</sub>(s)), ..., E(βv &centerdot; v<sub>m</sub>(s))
+- E(βw &centerdot; w<sub>1</sub>(s)), ..., E(βw &centerdot; w<sub>m</sub>(s))
+- E(βv &centerdot; &centerdot; t(s)), E(βw &centerdot; t(s))
 
 ## Proof
 - V<sub>free</sub> := E(v<sub>free</sub>(s)),   W := E(w(s)),   H := E(h(s)),
-- V'<sub>free</sub> := E(α v<sub>free</sub>(s)),   W' := E(α w(s)),   H' := E(α h(s)),
-- Y := E(βv v<sub>free</sub>(s) + βw w(s)))
+- V'<sub>free</sub> := E(α &centerdot; v<sub>free</sub>(s)),   W' := E(α &centerdot; w(s)),   H' := E(α &centerdot; h(s)),
+- Y := E(βv &centerdot; v<sub>free</sub>(s) + βw &centerdot; w(s)))
 
 
 ## Notes
@@ -40,14 +40,20 @@ Prover 의 `p(x)`는 `t(x)` **cofactors**로 포함하는 다항식임이 증명
 ### Polynomial Identity check protocol 의 문제점
 
 - Prover may not know the claimed polynomial `p(x)` at all.  
-He can calculate evaluation `t = t(r)`, select a random number h and set `p = t⋅h`,
-which will be accepted by the verifier as valid, since equation holds.
+He can calculate evaluation `t = t(r)`, select a random number `h` and set `p = t⋅h`,
+which will be accepted by the verifier as valid, since equation holds.  
+Prover는 `p(x)`를 몰라도, `t = t(r)`를 계산할 수 있다.  
+그리고 random number `h`를 선택하고, `p = t⋅h`를 계산한다. 
 
 - Because prover knows the random point `x = r`,
-he can construct any polynomial which has one shared point at `r` with `t(r) ⋅ h(r)`.
+he can construct any polynomial which has one shared point at `r` with `t(r) ⋅ h(r)`.  
+Prover 는 `r`, `h(x)`, `t(x)` 를 알고 있음으로 `p(r) = t(r) ⋅ h(r)`를 만족하는 다항식 `p(r)` 을 만들 수 있다.
 
 - In the original statement, prover claims to know a polynomial of a particular degree,
 in the current protocol there is no enforcement of degree.  
-Hence prover can cheat by using a polynomial of higher degree which also satisfies the cofactors check.
+Hence prover can cheat by using a polynomial of higher degree which also satisfies the cofactors check.  
+Prover 가 특정 차수의 다항식을 안다고 주장하지만,
+현재 프로토콜에서는 해당 차수를 강제할 방법이 없다.  
+이를 이용하여 Prover 는 `p(x)`로 아주 높은 차수의 방정식을 사용하여 (모든 cofactors 를 포함하는...)  
 
 위와 같은 문제를 해결하기 위해 Blind Evaluation 을 사용.
