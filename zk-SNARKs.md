@@ -62,7 +62,8 @@ Prover 가 특정 차수의 다항식을 안다고 주장하지만,
 - Polynomials check protocol 의 문제점은 Prover 가 `r` 을 알기 때문.
 - Prover 에게 `r`을 알리지 않고도 polynomial evaluation 을 하기 위해서 Homomorphic Encryption 사용.
 
-** protocol **
+**protocol**
+
 - Verifier
   - 랜덤 값 `s` 선택
   - E(s<sup>0</sup>), E(s<sup>1</sup>), ... , E(s<sup>d</sup>) 계산 & 전달.  
