@@ -1,13 +1,11 @@
-## Notes
-
-### Why are polynomials used ?
+## Why are polynomials used ?
 
 > the new protocol requires only one round and gives overwhelming confidence  
 > (almost 100% assuming d is sufficiently smaller than the upper bound of the range) in the statement compared to the inefficient bit check protocol.  
 [Source is here](https://medium.com/@imolfar/why-and-how-zk-snark-works-1-introduction-the-medium-of-a-proof-d946e931160)  
   
   
-### Polynomial Identity check protocol
+## Polynomial Identity check protocol
 
 Prover 는 `p(x)` 를 알고 있다고 주장할 때,  
 - Verifier 는 random number `r` 을 Prover 에게 전달.
@@ -15,7 +13,7 @@ Prover 는 `p(x)` 를 알고 있다고 주장할 때,
 - Verifier 는 자신이 직접 계산한 `t(r)` 과 수신한 p(r), h(r)을 가지고 `p(r) = t(r)⋅h(r)` 을 확인.  
 Prover 의 `p(x)`는 `t(x)` **cofactors**로 포함하는 다항식임이 증명.  
   
-### Polynomial Identity check protocol 의 문제점
+## Polynomial Identity check protocol 의 문제점
 
 - Prover may not know the claimed polynomial `p(x)` at all.  
 He can calculate evaluation `t = t(r)`, select a random number `h` and set `p = t⋅h`,
@@ -36,7 +34,7 @@ Prover 가 특정 차수의 다항식을 안다고 주장하지만,
 
 위와 같은 문제를 해결하기 위해 Blind Evaluation 을 사용.
 
-### Homomorphic Encryption 을 사용하는 이유
+## Homomorphic Encryption 을 사용하는 이유
 - Polynomials check protocol 의 문제점은 Prover 가 `r` 을 알기 때문.
 - Prover 에게 `r`을 알리지 않고도 polynomial evaluation 을 하기 위해서 Homomorphic Encryption 사용.
 
@@ -69,5 +67,5 @@ E(p(s)) 는,
 - Prover 에게 Verifier 의 정보(r) 공개하지 않고도 polynomial evaluation 가능하게 되었으나, 
 - 여전히 Prover 는 Verifier 가 제공한 값이 아닌 다른 방법으로 p' = h' &centerdot; t(s) 를 만족하는 값을 만들어 낼 수 있음.  
 
-### Knowledge-of-Exponent Assumption
+## Knowledge-of-Exponent Assumption
 - Verifier 가 준 E(s<sup>0</sup>), E(s<sup>1</sup>), ... , E(s<sup>d</sup>) 사용을 강제 하기 위하여.
