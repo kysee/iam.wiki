@@ -71,9 +71,8 @@ E(x) = g<sup>x</sup> ==> E(s<sup>d</sup>) = g<sup>s<sup>d</sup></sup> (homomorph
 Prover 는 암호화된 값으로 부터 `s` 값을 추출할 수 없음.
 
 - Prover
-  - E(p(s)) 계산.  
-p(x) = c<sub>3</sub>x<sup>3</sup> - c<sub>2</sub>x<sup>2</sup> + c<sub>0</sub> 이라 할 때,  
-E(p(s))  
+  - p(x) = c<sub>3</sub>x<sup>3</sup> - c<sub>2</sub>x<sup>2</sup> + c<sub>0</sub> 일때,  
+E(p(s)) 는,  
 = E(c<sub>3</sub>s<sup>3</sup> - c<sub>2</sub>s<sup>2</sup> + c<sub>0</sub>)  
 = g<sup>(c<sub>3</sub>&centerdot;s<sup>3</sup> - c<sub>2</sub>&centerdot;s<sup>2</sup> + c<sub>0</sub>&centerdot;s<sup>0</sup>)</sup>  
 = (g<sup>s<sup>3</sup></sup>)<sup>c<sub>3</sub></sup> &centerdot; (g<sup>s<sup>2</sup></sup>)<sup>-c<sub>2</sub></sup> &centerdot; (g<sup>s<sup>0</sup></sup>)<sup>c<sub>0</sub></sup>  
