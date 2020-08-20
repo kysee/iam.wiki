@@ -84,4 +84,4 @@ E(p(s))
 - Verifier
   - E(p(s)) = E(h(s))<sup>t(s)</sup> 확인.  
     g<sup>p(s)</sup> = (g<sup>h(s)</sup>)<sup>t(s)</sup> =  g<sup>h(s) &centerdot; t(s)</sup>
-  - 위 수식을 통해 `p(s) = h(s) &centerdot; t(s)` 임을 확인.
+  - 위 수식을 통해 `p(s)` = `h(s)` &centerdot; `t(s)` 임을 확인.
