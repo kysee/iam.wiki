@@ -62,7 +62,7 @@ Prover 가 특정 차수의 다항식을 안다고 주장하지만,
 - Polynomials check protocol 의 문제점은 Prover 가 `r` 을 알기 때문.
 - Prover 에게 `r`을 알리지 않고도 polynomial evaluation 을 하기 위해서 Homomorphic Encryption 사용.
 
-**protocol**
+**Protocol**
 
 - Verifier
   - 랜덤 값 `s` 선택
@@ -85,3 +85,9 @@ E(p(s)) 는,
   - E(p(s)) = E(h(s))<sup>t(s)</sup> 확인.  
     g<sup>p(s)</sup> = (g<sup>h(s)</sup>)<sup>t(s)</sup> =  g<sup>h(s) &centerdot; t(s)</sup>
   - 위 수식을 통해 `p(s)` = `h(s)` &centerdot; `t(s)` 임을 확인.
+
+**Problem**
+
+
+### Knowledge-of-Exponent Assumption
+- Verifier 가 준 E(s<sup>0</sup>), E(s<sup>1</sup>), ... , E(s<sup>d</sup>) 사용을 강제 하기 위하여.
