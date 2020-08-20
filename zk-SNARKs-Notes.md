@@ -34,6 +34,12 @@ Prover 가 특정 차수의 다항식을 안다고 주장하지만,
 
 위와 같은 문제를 해결하기 위해 Blind Evaluation 을 사용.
 
+## Homomorphic
+> In general, two operations are homomorphic if you can exchange their order without affecting the result.  
+> ...
+> More formally: E(x)E(y) ≡ x<sup>e</sup>y<sup>e</sup> ≡ (xy)<sup>e</sup> ≡ E(xy) (mod n), or in words: The product of the encryption of two messages is equal to the encryption of the product of the messages.  
+> [Source is here](https://blog.ethereum.org/2016/12/05/zksnarks-in-a-nutshell)
+
 ## Homomorphic Encryption 을 사용하는 이유
 - Polynomials check protocol 의 문제점은 Prover 가 `r` 을 알기 때문.
 - Prover 에게 `r`을 알리지 않고도 polynomial evaluation 을 하기 위해서 Homomorphic Encryption 사용.
