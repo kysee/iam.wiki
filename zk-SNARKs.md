@@ -57,3 +57,31 @@ Prover 가 특정 차수의 다항식을 안다고 주장하지만,
 이를 이용하여 Prover 는 `p(x)`로 아주 높은 차수의 방정식을 사용하여 (모든 cofactors 를 포함하는...)  
 
 위와 같은 문제를 해결하기 위해 Blind Evaluation 을 사용.
+
+### Homomorphic Encryption 을 사용하는 이유
+- Polynomials check protocol 의 문제점은 Prover 가 `r` 을 알기 때문.
+- Prover 에게 `r`을 알리지 않고도 polynomial evaluation 을 하기 위해서 Homomorphic Encryption 사용.
+
+** protocol **
+- Verifier
+  - 랜덤 값 `s` 선택
+  - E(s<sup>0</sup>), E(s<sup>1</sup>), ... , E(s<sup>d</sup>) 계산 & 전달.  
+E(x) = g<sup>x</sup> ==> E(s<sup>d</sup>) = g<sup>s<sup>d</sup></sup> (homomorphic encryption)  
+Prover 는 암호화된 값으로 부터 `s` 값을 추출할 수 없음.
+
+- Prover
+  - E(p(s)) 계산.  
+p(x) = c<sub>3</sub>x<sup>3</sup> - c<sub>2</sub>x<sup>2</sup> + c<sub>0</sub> 이라 할 때,  
+E(p(s))  
+= E(c<sub>3</sub>s<sup>3</sup> - c<sub>2</sub>s<sup>2</sup> + c<sub>0</sub>)  
+= g<sup>(c<sub>3</sub>&centerdot;s<sup>3</sup> - c<sub>2</sub>&centerdot;s<sup>2</sup> + c<sub>0</sub>&centerdot;s<sup>0</sup>)</sup>  
+= (g<sup>s<sup>3</sup></sup>)<sup>c<sub>3</sub></sup> &centerdot; (g<sup>s<sup>2</sup></sup>)<sup>-c<sub>2</sub></sup> &centerdot; (g<sup>s<sup>0</sup></sup>)<sup>c<sub>0</sub></sup>  
+= (E(s<sup>3</sup>))<sup>c<sub>3</sub></sup> &centerdot; (E(s<sup>2</sup>))<sup>-c<sub>2</sub></sup> &centerdot; (E(s<sup>0</sup>))<sup>c<sub>0</sub></sup>  
+  
+  - E(h(s)) 도 동일한 방법으로 계산
+  - E(p(s)), E(h(s)) 전달
+
+- Verifier
+  - E(p(s)) = E(h(s))<sup>t(s)</sup> 확인.  
+    g<sup>p(s)</sup> = (g<sup>h(s)</sup>)<sup>t(s)</sup> =  g<sup>h(s) &centerdot; t(s)</sup>
+  - 위 수식을 통해 `p(s) = h(s) &centerdot; t(s)` 임을 확인.
