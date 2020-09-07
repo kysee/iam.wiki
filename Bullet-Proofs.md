@@ -4,21 +4,22 @@ L = g<sub>2</sub><sup>a1</sup>
 R = g<sub>1</sub><sup>a2</sup>  
   
   
-P 와 L, R 값이 어떤 수 a1, a2 에 대하여 위와 같은 관계를 가짐을 증명  
+P, L, R 값이 어떤 수 a1, a2 에 대하여 위와 같은 관계를 가짐을 P,L,R,g<sub>1</sub>,g<sub>2</sub> 만으로 증명 할 수 없음.  
 
-**g' = g<sub>1</sub><sup>x<sup>-1</sup></sup>g<sub>2</sub><sup>x</sup>** 이라 할 때,  
-**P' = L<sup>x<sup>2</sup></sup> &sdot; P &sdot; R<sup>x<sup>-2</sup></sup> = (g')<sup>a1&sdot;x+a2&sdot;x<sup>-1</sup></sup>**
   
 <hr>
 
 So...  
 
-**P, L, R, &alpha;**(&because;&alpha; = a1&sdot;x+a2&sdot;x<sup>-1</sup>) 을 가지고,   
+**g' = g<sub>1</sub><sup>x<sup>-1</sup></sup>g<sub>2</sub><sup>x</sup>** 이라 할 때,  
+**P' = L<sup>x<sup>2</sup></sup> &sdot; P &sdot; R<sup>x<sup>-2</sup></sup> = (g')<sup>a1&sdot;x+a2&sdot;x<sup>-1</sup></sup>** 이므로, 
+
+**P, L, R, &alpha;**(= a1&sdot;x + a2&sdot;x<sup>-1</sup>) 을 가지고,   
 
 다음을 계산하여,   
   
 P'<sub>1</sub> = L<sup>x<sup>2</sup></sup> &sdot; P &sdot; R<sup>x<sup>-2</sup></sup>  
-P'<sub>2</sub> = (g')<sup>&alpha;</sup>  
+P'<sub>2</sub> = (g')<sup>&alpha;</sup> (&because; &alpha; = a1&sdot;x + a2&sdot;x<sup>-1</sup>)  
   
 **P'<sub>1</sub> = P'<sub>2</sub>** 이면  
 
