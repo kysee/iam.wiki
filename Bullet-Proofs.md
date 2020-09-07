@@ -1,4 +1,4 @@
-g<sub>1</sub>, g<sub>2</sub> = 임의의 공개된 수  
+g<sub>1</sub>, g<sub>2</sub> &isin; &Gopf;  
 P = g<sub>1</sub><sup>a1</sup>g<sub>2</sub><sup>a2</sup>  
 L = g<sub>2</sub><sup>a1</sup>  
 R = g<sub>1</sub><sup>a2</sup>  
