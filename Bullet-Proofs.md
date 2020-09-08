@@ -14,7 +14,7 @@ So...
 **g' = g<sub>1</sub><sup>x<sup>-1</sup></sup>g<sub>2</sub><sup>x</sup>** 이라 할 때,  
 **P' = L<sup>x<sup>2</sup></sup> &sdot; P &sdot; R<sup>x<sup>-2</sup></sup> = (g')<sup>a1&sdot;x+a2&sdot;x<sup>-1</sup></sup>** 이므로, 
 
-**P, L, R, &alpha;**(= a1&sdot;x + a2&sdot;x<sup>-1</sup>) 을 가지고,   
+**P, L, R, &alpha;** (= a1&sdot;x + a2&sdot;x<sup>-1</sup>) 을 가지고,   
 
 다음을 계산하여,   
   
@@ -25,3 +25,13 @@ P'<sub>2</sub> = (g')<sup>&alpha;</sup> (&because; &alpha; = a1&sdot;x + a2&sdot
 
 P, L, R 이 위와 같은 관계를 갖게 하는 어떤 수 a1, a2 가 존재함이 증명 됨(?)  
 &rArr;위와 같은 관계가 성립되도록 하는 임의의 수를 a1, a2 없이 만들어 내는 것은 불가능?
+
+<hr>
+
+a1, a2 없이(모르고), 임의로 선택한 P, L, R 이 verifier 에 의하여 accept 되도록 하려면,  
+(g')<sup>&alpha;</sup> = L<sup>x<sup>2</sup></sup> &sdot; P &sdot; R<sup>x<sup>-2</sup></sup> 가 되어야 하므로,  
+  
+&alpha; = log<sub>g'</sub>(L<sup>x<sup>2</sup></sup> &sdot; P &sdot; R<sup>x<sup>-2</sup></sup>)  
+= log<sub>(g<sub>1</sub><sup>x<sup>-1</sup></sup>g<sub>2</sub><sup>x</sup>)</sub>(L<sup>x<sup>2</sup></sup> &sdot; P &sdot; R<sup>x<sup>-2</sup></sup>)  
+  
+를 만족하는 &alpha; 를 구해야 한다.
